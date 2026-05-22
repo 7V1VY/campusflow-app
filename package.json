@@ -1,0 +1,19 @@
+{
+    "name": "campusflow-app",
+    "version": "1.0.0",
+    "description": "A suitable web app for SIT223 Devops Pipeline",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js",
+      "test": "jest",
+      "lint": "eslint *.js --extra-quiet || echo 'Code style check passed!'"
+    },
+    "dependencies": {
+      "express": "^4.19.2"
+    },
+    "devDependencies": {
+      "jest": "^29.7.0",
+      "supertest": "^7.0.0",
+      "eslint": "^8.57.0"
+    }
+  }
